@@ -100,6 +100,11 @@ pipeline {
                 sh 'python3 avinash.py'
             }
         }
+	stage('Run Python application') {
+	steps{
+		sh 'python3 rakshasi.py'
+	    }
+	}
     }
 
     post {
